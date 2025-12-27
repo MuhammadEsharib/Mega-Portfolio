@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+  <link rel="stylesheet" href="../Favicon/favicon.ico">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Prism.js -->
+  <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-markup.min.js"></script>
+</head>
+
+<body class="p-4 flex flex-col justify-center items-center bg-gray-900 text-white min-h-screen">
+
+  <!-- Header -->
+  <header class="fixed top-0 w-full z-50 bg-slate-900 border-b border-gray-800">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+
+      <!-- Logo -->
+      <a href="../index.html" class="text-xl font-bold text-blue-400 tracking-tight">
+        MegaPortfolio
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+        <a href="../index.html" class="hover:text-blue-400 transition">Home</a>
+        <a href="../about.html" class="hover:text-blue-400 transition">About</a>
+        <a href="../projects.html" class="hover:text-blue-400 transition">Projects</a>
+        <a href="../service.html" class="hover:text-blue-400 transition">Services</a>
+        <a href="../contact.html" class="hover:text-blue-400 transition">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-toggle" aria-label="Open menu" class="md:hidden focus:outline-none">
+        <img id="menu-icon" src="../Assets/Icons/bars-solid-full.svg" alt="Menu" loading="lazy"
+          class="w-6 h-6 opacity-80 hover:opacity-100 transition" />
+      </button>
+
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-menu" class="fixed top-0 left-0 h-full w-56 bg-slate-900 border-r border-gray-800
+             md:hidden z-50 transform -translate-x-full opacity-0 pointer-events-none
+             transition-all duration-300 ease-out p-6 space-y-6">
+
+      <a href="../index.html" class="block text-slate-300 hover:text-blue-400 transition">Home</a>
+      <a href="../about.html" class="block text-slate-300 hover:text-blue-400 transition">About</a>
+      <a href="../projects.html" class="block text-slate-300 hover:text-blue-400 transition">Projects</a>
+      <a href="../service.html" class="block text-slate-300 hover:text-blue-400 transition">Services</a>
+      <a href="../contact.html" class="block text-slate-300 hover:text-blue-400 transition">Contact</a>
+
+    </nav>
+  </header>
+
+  <main>
+    <section class="main-container flex flex-col justify-center items-center">
+      <h1 class="text-4xl font-extrabold text-blue-400 mb-6 text-center animate-pulse">Unlock the Magic Behind the
+        Project ✨</h1>
+      <p class="mb-6 text-gray-300 text-center">Peek under the hood and see the secrets of this project. Ready to
+        be amazed? 🚀</p>
+      <div class="modal-container">
+        <button id="openModal"
+          class="bg-blue-500 font-bold px-6 py-3 rounded-xl hover:bg-blue-600 transition transform hover:scale-105">Open
+          the Vault 🔐</button>
+      </div>
+      <div id="modal" class="fixed inset-0 z-50 hidden justify-center items-center" role="dialog"
+        aria-labelledby="modal-title">
+        <div id="overlay" class="absolute inset-0 bg-black/70 "></div>
+        <div id="modalCard"
+          class="relative bg-gray-900 w-full flex flex-col p-6 max-w-4xl shadow-xl rounded-xl transform scale-90 opacity-0 transition-all duration-500 ease-in-out">
+          <button id="closeModal" class="absolute right-4 top-4 text-2xl hover:text-red-500 transition">X</button>
+          <h2 id="modal-title" class="text-center text-blue-400 mb-4 font-bold text-2xl"> Source Code: Handle
+            With Care ⚡
+          </h2>
+          <p class="text-gray-300 mb-4 text-center">Only the brave shall copy this code 🛡️</p>
+          <pre class="max-h-[60vh] overflow-auto rounded-lg p-4 bg-gray-800">
+                        <code id="codeBlock" class="language-html">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en" class="scroll-smooth"&gt;
+
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;title&gt;Resume Generator&lt;/title&gt;
+&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+&lt;/head&gt;
+
+&lt;body class="bg-gray-100 p-4"&gt;
+
+&lt;div class="max-w-4xl mx-auto bg-white p-6 rounded-lg shadow-lg"&gt;
+&lt;h1 class="text-3xl font-bold mb-6 text-center"&gt;Resume Generator&lt;/h1&gt;
+
+&lt;!-- Form Section --&gt;
+&lt;form id="resumeForm" action="#" method="post" class="space-y-4"&gt;
+&lt;div&gt;
+&lt;label class="block font-medium"&gt;Full Name&lt;/label&gt;
+&lt;input type="text" name="name" class="w-full border border-gray-300 rounded p-2" placeholder="John Doe" required&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label class="block font-medium"&gt;Email&lt;/label&gt;
+&lt;input type="email" name="email" class="w-full border border-gray-300 rounded p-2" placeholder="john@example.com"
+required&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label class="block font-medium"&gt;Phone&lt;/label&gt;
+&lt;input type="text" name="phone" class="w-full border border-gray-300 rounded p-2" placeholder="+1 234 567 890"
+required&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label class="block font-medium"&gt;Summary&lt;/label&gt;
+&lt;textarea name="summary" class="w-full border border-gray-300 rounded p-2" placeholder="Write a short summary about
+yourself"&gt;&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label class="block font-medium"&gt;Education&lt;/label&gt;
+&lt;textarea name="education" class="w-full border border-gray-300 rounded p-2" placeholder="Your education
+details"&gt;&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label class="block font-medium"&gt;Experience&lt;/label&gt;
+&lt;textarea name="experience" class="w-full border border-gray-300 rounded p-2" placeholder="Your work
+experience"&gt;&lt;/textarea&gt;
+&lt;/div&gt;
+&lt;div&gt;
+&lt;label class="block font-medium"&gt;Skills&lt;/label&gt;
+&lt;input type="text" name="skills" class="w-full border border-gray-300 rounded p-2" placeholder="e.g., JavaScript,
+HTML, CSS"&gt;
+&lt;/div&gt;
+&lt;button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"&gt;Generate
+Resume&lt;/button&gt;
+&lt;/form&gt;
+
+&lt;!-- Resume Display Section --&gt;
+&lt;div id="resumeDisplay" class="mt-8 p-6 border border-gray-300 rounded hidden"&gt;
+&lt;h2 class="text-2xl font-bold mb-2" id="displayName"&gt;&lt;/h2&gt;
+&lt;p class="text-gray-700 mb-1" id="displayEmail"&gt;&lt;/p&gt;
+&lt;p class="text-gray-700 mb-4" id="displayPhone"&gt;&lt;/p&gt;
+&lt;h3 class="font-semibold text-lg"&gt;Summary&lt;/h3&gt;
+&lt;p class="mb-4" id="displaySummary"&gt;&lt;/p&gt;
+&lt;h3 class="font-semibold text-lg"&gt;Education&lt;/h3&gt;
+&lt;p class="mb-4" id="displayEducation"&gt;&lt;/p&gt;
+&lt;h3 class="font-semibold text-lg"&gt;Experience&lt;/h3&gt;
+&lt;p class="mb-4" id="displayExperience"&gt;&lt;/p&gt;
+&lt;h3 class="font-semibold text-lg"&gt;Skills&lt;/h3&gt;
+&lt;p id="displaySkills"&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+const form = document.getElementById('resumeForm');
+const display = document.getElementById('resumeDisplay');
+
+form.addEventListener('submit', (e) =&gt; {
+e.preventDefault(); // prevent actual submission for demo
+
+const formData = new FormData(form);
+
+// Set display values
+document.getElementById('displayName').textContent = formData.get('name');
+document.getElementById('displayEmail').textContent = formData.get('email');
+document.getElementById('displayPhone').textContent = formData.get('phone');
+document.getElementById('displaySummary').textContent = formData.get('summary');
+document.getElementById('displayEducation').textContent = formData.get('education');
+document.getElementById('displayExperience').textContent = formData.get('experience');
+document.getElementById('displaySkills').textContent = formData.get('skills');
+
+display.classList.remove('hidden');
+display.scrollIntoView({ behavior: 'smooth' });
+});
+&lt;/script&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;
+
+                        </code>
+                    </pre>
+          <!-- Copy Button -->
+          <div class="mt-4 flex justify-center">
+            <button id="copyCode"
+              class="bg-green-500 py-2 font-medium px-6 rounded-lg hover:bg-green-600 transition transform hover:scale-105">Grab
+              the Magic ✨</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../JavaScript/menu.js"></script>
+  <script src="../JavaScript/code.js"></script>
+  <script src="../JavaScript/scroll.js"></script>
+</body>
+
+</html>

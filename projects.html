@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Work Showcase</title>
+    <meta name="description" content="A collection of my latest web development and UI projects">
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="shortcut icon" href="Favicon/favicon.ico" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-slate-900 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="index.html" class="text-xl font-bold text-blue-400 tracking-tight">
+                MegaPortfolio
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+                <a href="index.html" class="hover:text-blue-400 transition">Home</a>
+                <a href="about.html" class="hover:text-blue-400 transition">About</a>
+                <a href="projects.html" class="hover:text-blue-400 transition">Projects</a>
+                <a href="service.html" class="hover:text-blue-400 transition">Services</a>
+                <a href="contact.html" class="hover:text-blue-400 transition">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" aria-label="Open menu" class="md:hidden focus:outline-none">
+                <img id="menu-icon" src="Assets/Icons/bars-solid-full.svg" alt="Menu" loading="lazy"
+                    class="w-6 h-6 opacity-80 hover:opacity-100 transition" />
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav id="mobile-menu" class="fixed top-0 left-0 h-full w-56 bg-slate-900 border-r border-gray-800
+             md:hidden z-50 transform -translate-x-full opacity-0 pointer-events-none
+             transition-all duration-300 ease-out p-6 space-y-6">
+
+            <a href="index.html" class="block text-slate-300 hover:text-blue-400 transition">Home</a>
+            <a href="about.html" class="block text-slate-300 hover:text-blue-400 transition">About</a>
+            <a href="projects.html" class="block text-slate-300 hover:text-blue-400 transition">Projects</a>
+            <a href="service.html" class="block text-slate-300 hover:text-blue-400 transition">Services</a>
+            <a href="contact.html" class="block text-slate-300 hover:text-blue-400 transition">Contact</a>
+
+        </nav>
+    </header>
+
+    <main>
+        <!-- Projects Grid Section - Neon Dark Theme with Aspect-Video Images -->
+        <section class="py-24 bg-gray-900 px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-indigo-400">My Work Showcase</h2>
+            <p class="text-center text-gray-400 mb-12 max-w-2xl mx-auto">
+                A selection of projects demonstrating my skills in frontend development,
+                UI design, and interactive web experiences.
+            </p>
+
+            <!-- Project Card Example -->
+            <div
+                class="max-w-6xl mx-auto grid gap-5 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4">
+                <!-- Button 1 -->
+                <button class="project-card relative flex flex-col items-center text-center p-4 rounded-xl
+                               bg-gray-800 hover:bg-gray-700 shadow-lg shadow-indigo-500/40
+                               border-2 border-indigo-500 border-opacity-50 hover:border-opacity-100
+                               transition transform hover:scale-105 duration-300
+                               hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]"
+                    aria-label="Amazon Web Remake - Responsive E-commerce UI" data-title="Amazon Web Remake"
+                    data-description="A responsive remake of the Amazon web interface using HTML, CSS, and modern responsive design techniques. Includes product cards, navigation, and footer sections."
+                    data-tech="HTML,CSS,Responsive design"
+                    data-github="https://github.com/MuhammadEsharib/Amazon-Web-Remake-1.0"
+                    data-live="https://amazon-web-remake-1-0.vercel.app/" data-preview="https://plus.unsplash.com/premium_photo-1684785618727-378a3a5e91c5?q=80&w=784&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+                    <!-- Image Wrapper -->
+                    <div
+                        class="w-full aspect-video rounded-lg overflow-hidden mb-3 shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_15px_rgba(99,102,241,0.7)]">
+                        <img src="https://plus.unsplash.com/premium_photo-1684785618727-378a3a5e91c5?q=80&w=784&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" loading="lazy" alt="Preview of Amazon Web Remake project"
+                            class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <span class="text-indigo-400 text-lg font-semibold mt-2">🛒 Amazon Web Remake</span>
+                </button>
+
+                <!-- Button 2 -->
+                <button class="project-card relative flex flex-col items-center text-center p-4 rounded-xl
+                               bg-gray-800 hover:bg-gray-700 shadow-lg shadow-indigo-500/40
+                               border-2 border-indigo-500 border-opacity-50 hover:border-opacity-100
+                               transition transform hover:scale-105 duration-300
+                               hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]" aria-label="JavaScript Calculator Correct"
+                    data-title="JavaScript Calculator - Correct"
+                    data-description="A fully functional JavaScript calculator handling basic arithmetic operations correctly."
+                    data-tech="HTML,CSS,JavaScript" data-github="https://github.com/MuhammadEsharib?tab=repositories"
+                    data-live="Projects/p1.html" data-preview="https://plus.unsplash.com/premium_photo-1715107535309-b2e39f3b5f2b?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+                    <!-- Image Wrapper -->
+                    <div
+                        class="w-full aspect-video rounded-lg overflow-hidden mb-3 shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_15px_rgba(99,102,241,0.7)]">
+                        <img loading="lazy" src="https://plus.unsplash.com/premium_photo-1715107535309-b2e39f3b5f2b?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Correct JS calculator preview" class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <span class="text-indigo-400 text-lg font-semibold mt-2">🟢 JS Calculator - Correct</span>
+                </button>
+
+                <!-- Button 3 -->
+                <button class="project-card relative flex flex-col items-center text-center p-4 rounded-xl
+                               bg-gray-800 hover:bg-gray-700 shadow-lg shadow-indigo-500/40
+                               border-2 border-indigo-500 border-opacity-50 hover:border-opacity-100
+                               transition transform hover:scale-105 duration-300
+                               hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]"
+                    aria-label="Responsive Grid Layout Professional Portfolio" data-title="Responsive Grid Layout"
+                    data-description="A professional portfolio layout demonstrating responsive grid techniques using HTML, Vanilla CSS, and JavaScript. Designed for modern web displays and devices."
+                    data-tech="HTML,Vanilla CSS,JavaScript"
+                    data-github="https://github.com/MuhammadEsharib/Responsive-Grid-Layout-PROFESSIONAL-"
+                    data-live="https://responsive-grid-layout-professional.vercel.app/" data-preview="https://blog.pixelfreestudio.com/wp-content/uploads/2024/07/css-grid-1024x683.png">
+
+                    <!-- Image Wrapper -->
+                    <div
+                        class="w-full aspect-video rounded-lg overflow-hidden mb-3 shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_15px_rgba(99,102,241,0.7)]">
+                        <img src="https://blog.pixelfreestudio.com/wp-content/uploads/2024/07/css-grid-1024x683.png" alt="Preview of Responsive Grid Layout project" loading="lazy"
+                            class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <span class="text-indigo-400 text-lg font-semibold mt-2">🖼️ Responsive Grid Layout</span>
+                </button>
+
+                <!-- Button 4 -->
+                <button class="project-card relative flex flex-col items-center text-center p-4 rounded-xl
+                               bg-gray-800 hover:bg-gray-700 shadow-lg shadow-indigo-500/40
+                               border-2 border-indigo-500 border-opacity-50 hover:border-opacity-100
+                               transition transform hover:scale-105 duration-300
+                               hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]" aria-label="JavaScript Calculator Faulty"
+                    data-title="JS Calculator - Faulty"
+                    data-description="An intentionally faulty JavaScript calculator used to demonstrate debugging and error handling skills."
+                    data-tech="HTML,Tailwind,JavaScript"
+                    data-github="https://github.com/MuhammadEsharib?tab=repositories" data-live="Projects/p2.html"
+                    data-preview="https://media.gettyimages.com/id/508476167/photo/broken-calculator-against-gray-background.jpg?s=1024x1024&w=gi&k=20&c=RwJfBjiXlWK8w6KFaRo5Azmrg6BYUA_wcMAEquzOn4k=">
+
+                    <!-- Image Wrapper -->
+                    <div
+                        class="w-full aspect-video rounded-lg overflow-hidden mb-3 shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_15px_rgba(99,102,241,0.7)]">
+                        <img src="https://media.gettyimages.com/id/508476167/photo/broken-calculator-against-gray-background.jpg?s=1024x1024&w=gi&k=20&c=RwJfBjiXlWK8w6KFaRo5Azmrg6BYUA_wcMAEquzOn4k=" loading="lazy" alt="Faulty JS calculator preview" class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <span class="text-indigo-400 text-lg font-semibold mt-2">⚠️ JS Calculator - Faulty</span>
+                </button>
+
+                <!-- Button 5 -->
+                <button class="project-card relative flex flex-col items-center text-center p-4 rounded-xl
+                               bg-gray-800 hover:bg-gray-700 shadow-lg shadow-indigo-500/40
+                               border-2 border-indigo-500 border-opacity-50 hover:border-opacity-100
+                               transition transform hover:scale-105 duration-300
+                               hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]" aria-label="Youtube Clone - Responsive UI"
+                    data-title="Youtube Clone - Responsive UI"
+                    data-description="A responsive clone of the YouTube interface using HTML and Tailwind CSS. Features video thumbnails, navigation, and search functionality."
+                    data-tech="HTML,Tailwind" data-github="https://github.com/MuhammadEsharib?tab=repositories"
+                    data-live="Projects/p3.html" data-preview="https://i.pinimg.com/736x/81/17/6a/81176aa9c101f90ddc01fe69d935591e.jpg">
+
+                    <!-- Image Wrapper -->
+                    <div
+                        class="w-full aspect-video rounded-lg overflow-hidden mb-3 shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_15px_rgba(99,102,241,0.7)]">
+                        <img src="https://i.pinimg.com/736x/81/17/6a/81176aa9c101f90ddc01fe69d935591e.jpg" alt="preview of youtube clone interface" loading="lazy"
+                            class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <span class="text-indigo-400 text-lg font-semibold mt-2">📺 YouTube Clone</span>
+                </button>
+
+                <!-- Button 6 -->
+                <button class="project-card relative flex flex-col items-center text-center p-4 rounded-xl
+                               bg-gray-800 hover:bg-gray-700 shadow-lg shadow-indigo-500/40
+                               border-2 border-indigo-500 border-opacity-50 hover:border-opacity-100
+                               transition transform hover:scale-105 duration-300
+                               hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]" aria-label="C Factorial Program"
+                    data-title="C Factorial Program"
+                    data-description="A console program in C to calculate factorial using loops and recursion."
+                    data-tech="C" data-github="https://github.com/MuhammadEsharib?tab=repositories"
+                    data-live="Projects/p4.html" data-preview="https://lh3.googleusercontent.com/90-NT-B3dKwLNyLO09ftGiQ9oPk_eKlqsUtebofltgc2HODNecRAkv13K7l6f0lKWRoZ9SQiKYpjk7pifKeEqiKo=s1280-w1280-h800">
+
+                    <!-- Image Wrapper -->
+                    <div
+                        class="w-full aspect-video rounded-lg overflow-hidden mb-3 shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_15px_rgba(99,102,241,0.7)]">
+                        <img src="https://lh3.googleusercontent.com/90-NT-B3dKwLNyLO09ftGiQ9oPk_eKlqsUtebofltgc2HODNecRAkv13K7l6f0lKWRoZ9SQiKYpjk7pifKeEqiKo=s1280-w1280-h800" loading="lazy" alt="C factorial program preview" class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <span class="text-indigo-400 text-lg font-semibold mt-2">🔢 C Factorial</span>
+                </button>
+
+                <!-- Button 7 -->
+                <button class="project-card relative flex flex-col items-center text-center p-4 rounded-xl
+                               bg-gray-800 hover:bg-gray-700 shadow-lg shadow-indigo-500/40
+                               border-2 border-indigo-500 border-opacity-50 hover:border-opacity-100
+                               transition transform hover:scale-105 duration-300
+                               hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]" aria-label="Resume Generator"
+                    data-title="Resume Generator"
+                    data-description="A dynamic JavaScript tool that allows users to input personal and professional details to generate a formatted resume ready for download as PDF or print."
+                    data-tech="HTML,Tailwind,JavaScript"
+                    data-github="https://github.com/MuhammadEsharib?tab=repositories" data-live="Projects/p5.html"
+                    data-preview="https://colorlib.com/wp/wp-content/uploads/sites/2/15_resume-mockup.jpg">
+
+                    <!-- Image Wrapper -->
+                    <div
+                        class="w-full aspect-video rounded-lg overflow-hidden mb-3 shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_15px_rgba(99,102,241,0.7)]">
+                        <img src="https://colorlib.com/wp/wp-content/uploads/sites/2/15_resume-mockup.jpg" alt="preview of resume generator interface"
+                            class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <span class="text-indigo-400 text-lg font-semibold mt-2">📄 Resume Generator</span>
+                </button>
+
+                <!-- Button 8 -->
+                <button class="project-card relative flex flex-col items-center text-center p-4 rounded-xl
+                               bg-gray-800 hover:bg-gray-700 shadow-lg shadow-indigo-500/40
+                               border-2 border-indigo-500 border-opacity-50 hover:border-opacity-100
+                               transition transform hover:scale-105 duration-300
+                               hover:shadow-[0_0_20px_rgba(99,102,241,0.6)]" aria-label="C Calculator Correct"
+                    data-title="C Calculator - Correct"
+                    data-description="A reliable console-based calculator written in C that correctly handles basic arithmetic operations with accurate results, proper operator logic, and clean input/output handling."
+                    data-tech="C" data-github="https://github.com/MuhammadEsharib?tab=repositories"
+                    data-live="Projects/p6.html"
+                    data-preview="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzW5_zLQ5I6OicpQ2m84jYyiR6JG-awoHKlA&s">
+
+                    <!-- Image Wrapper -->
+                    <div
+                        class="w-full aspect-video rounded-lg overflow-hidden mb-3 shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_15px_rgba(99,102,241,0.7)]">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzW5_zLQ5I6OicpQ2m84jYyiR6JG-awoHKlA&s" alt="Correct C calculator preview" class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <span class="text-indigo-400 text-lg font-semibold mt-2">🟢 C Calculator - Correct</span>
+                </button>
+
+            </div>
+
+            <!-- Modal -->
+            <div id="modal" class="hidden fixed inset-0 z-50 flex items-center justify-center">
+                <div id="overlay" class="absolute inset-0 bg-black/80"></div>
+                <div
+                    class="modal-card relative bg-gray-800 p-6 rounded-xl max-w-lg w-full scale-90 opacity-0 transition-all shadow-lg shadow-indigo-500/40">
+                    <button id="closeModal"
+                        class="absolute right-3 text-2xl top-4 text-indigo-400 hover:text-red-500 transition">✕</button>
+
+                    <div id="modalPreview" class="mb-4 rounded-lg overflow-hidden">
+                        <img src="" alt="Project Preview"
+                            class="w-full h-60 object-cover rounded-lg shadow-md shadow-indigo-500/50 transition duration-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.8)]">
+                    </div>
+
+                    <h2 id="modalTitle" class="text-2xl font-bold mb-2 text-indigo-400"></h2>
+                    <p id="modalDescription" class="mb-4 text-gray-200"></p>
+                    <div id="modalTech" class="flex flex-wrap gap-2 mb-5 text-gray-300"></div>
+
+                    <div class="flex justify-end gap-3">
+                        <a id="modalGitHub"
+                            class="px-4 py-2 rounded-lg border-2 border-indigo-400 text-indigo-400 hover:bg-indigo-500 hover:text-white hover:shadow-[0_0_15px_rgba(99,102,241,0.8)] transition">GitHub</a>
+                        <a id="modalLive"
+                            class="px-4 py-2 rounded-lg bg-indigo-400 text-gray-900 hover:bg-indigo-500 hover:text-white hover:shadow-[0_0_15px_rgba(99,102,241,0.8)] transition">Live
+                            Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-center mt-16">
+                <a href="index.html"
+                    class="text-gray-900 bg-indigo-400 rounded-full px-10 py-4 hover:bg-indigo-500 hover:shadow-[0_0_15px_rgba(99,102,241,0.8)] transition font-semibold">Back
+                    to Home</a>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <!-- Copyright -->
+            <p class="text-sm md:text-base text-gray-400">
+                &copy; 2025 MegaPortfolio. All rights reserved.
+            </p>
+
+            <!-- Social Icons -->
+            <div class="flex gap-4">
+                <a href="#" class="transition-transform hover:scale-110">
+                    <img src="Assets/Images/instagram.png" alt="Instagram" loading="lazy"
+                        class="w-8 h-8 object-contain" />
+                </a>
+                <a href="#" class="transition-transform hover:scale-110">
+                    <img src="Assets/Images/facebook.png" alt="Facebook" loading="lazy"
+                        class="w-8 h-8 object-contain" />
+                </a>
+                <a href="#" class="transition-transform hover:scale-110">
+                    <img src="Assets/Images/twitter.png" alt="Twitter" loading="lazy" class="w-8 h-8 object-contain" />
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="JavaScript/menu.js"></script>
+    <script src="JavaScript/scroll.js"></script>
+    <script src="JavaScript/modalCard.js"></script>
+</body>
+
+</html>

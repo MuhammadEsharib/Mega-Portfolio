@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="MegaPortfolio - Modern web developer portfolio showcasing projects, skills, and contact info." />
+  <meta name="author" content="Esharib">
+  <meta name="keywords" content="Frontend Developer, Portfolio, HTML, CSS, JavaScript">
+  <title>Dev - Portfolio | Esharib</title>
+  <link rel="stylesheet" href="CSS/styles.css" />
+  <link rel="stylesheet" href="CSS/slider.css" />
+  <link rel="stylesheet" href="CSS/slides.css">
+  <link rel="shortcut icon" href="Favicon/favicon.ico" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white">
+  <!-- Header -->
+  <header class="fixed top-0 w-full z-50 bg-slate-900 border-b border-gray-800">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+
+      <!-- Logo -->
+      <a href="index.html" class="text-xl font-bold text-blue-400 tracking-tight">
+        MegaPortfolio
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+        <a href="#home" class="hover:text-blue-400 transition">Home</a>
+        <a href="#about" class="hover:text-blue-400 transition">About</a>
+        <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+        <a href="#service" class="hover:text-blue-400 transition">Services</a>
+        <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-toggle" aria-label="Open menu" class="md:hidden focus:outline-none">
+        <img id="menu-icon" src="Assets/Icons/bars-solid-full.svg" alt="Menu" loading="lazy"
+          class="w-6 h-6 opacity-80 hover:opacity-100 transition" />
+      </button>
+
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-menu" class="fixed top-0 left-0 h-full w-56 bg-slate-900 border-r border-gray-800
+             md:hidden z-50 transform -translate-x-full opacity-0 pointer-events-none
+             transition-all duration-300 ease-out p-6 space-y-6">
+
+      <a href="#home" class="block text-slate-300 hover:text-blue-400 transition">Home</a>
+      <a href="#about" class="block text-slate-300 hover:text-blue-400 transition">About</a>
+      <a href="#projects" class="block text-slate-300 hover:text-blue-400 transition">Projects</a>
+      <a href="#service" class="block text-slate-300 hover:text-blue-400 transition">Services</a>
+      <a href="#contact" class="block text-slate-300 hover:text-blue-400 transition">Contact</a>
+
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="relative h-screen overflow-hidden bg-slate-900">
+
+      <!-- Background Slider -->
+      <div class="absolute inset-0">
+        <div class="slides flex w-full h-full">
+          <img src="Assets/Images/slider1.jfif" alt="Frontend code editor" loading="lazy" fetchpriority="high"
+            class="w-full h-full object-cover" />
+          <img src="Assets/Images/slider2" alt="UI UX workspace" loading="lazy" class="w-full h-full object-cover" />
+          <img src="Assets/Images/slider3.jfif" alt="Minimal developer workspace" loading="lazy"
+            class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <!-- Dark Overlay -->
+      <div class="absolute inset-0 bg-black/75"></div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-6">
+
+        <h1 class="text-[clamp(3rem,6vw,4.75rem)] font-extrabold text-slate-50 mb-4">
+          Hi, I’m <span class="text-blue-400">Esharib</span>
+        </h1>
+
+        <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mb-6 leading-relaxed">
+          A frontend developer crafting modern, responsive, and user-focused web
+          experiences.
+        </p>
+
+        <!-- Tech Stack -->
+        <p class="text-slate-400 text-sm mb-10">
+          HTML • CSS • JavaScript • Tailwind CSS
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex gap-4 flex-wrap justify-center">
+          <a href="#projects"
+            class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-medium transition">
+            View Projects
+          </a>
+
+          <a href="#contact"
+            class="border border-gray-600 text-slate-200 px-8 py-3 rounded-lg hover:bg-white hover:text-black transition">
+            Get in Touch
+          </a>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 text-slate-400 text-sm animate-bounce">
+          ↓ Scroll
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-4 bg-slate-950">
+      <div class="max-w-5xl mx-auto text-center">
+
+        <h2 class="text-4xl md:text-5xl font-bold text-slate-50 mb-6">
+          About Me
+        </h2>
+
+        <p class="text-slate-400 max-w-3xl mx-auto mb-14 leading-relaxed">
+          I'm a frontend developer focused on building clean, responsive, and
+          user-friendly web experiences. I enjoy transforming ideas into
+          functional interfaces and continuously improving my skills.
+        </p>
+
+        <!-- Stats -->
+        <div class="grid gap-8 sm:grid-cols-3">
+          <div class="border border-gray-800 rounded-xl py-6">
+            <h3 class="text-3xl font-bold text-blue-400 mb-2">5+</h3>
+            <p class="text-slate-400 text-sm">Months Experience</p>
+          </div>
+
+          <div class="border border-gray-800 rounded-xl py-6">
+            <h3 class="text-3xl font-bold text-blue-400 mb-2">10+</h3>
+            <p class="text-slate-400 text-sm">Projects Completed</p>
+          </div>
+
+          <div class="border border-gray-800 rounded-xl py-6">
+            <h3 class="text-3xl font-bold text-blue-400 mb-2">5+</h3>
+            <p class="text-slate-400 text-sm">Technologies Learned</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Featured CTA Section -->
+    <section class="py-24 px-4 bg-gray-900 border-t border-gray-800">
+      <div class="max-w-5xl mx-auto text-center">
+
+        <h2 class="text-4xl md:text-5xl font-extrabold text-slate-50 mb-6 leading-tight">
+          Building the future,<br />
+          one line of <span class="text-blue-400">code</span> at a time.
+        </h2>
+
+        <p class="text-slate-400 text-lg max-w-2xl mx-auto mb-10">
+          I design and develop modern, stable, and responsive websites that focus
+          on performance, usability, and clean UI.
+        </p>
+
+        <a href="#contact"
+          class="inline-block bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-lg transition">
+          Let’s Work Together
+        </a>
+
+      </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-4 bg-slate-950">
+      <div class="max-w-7xl mx-auto">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-14">
+          <h2 class="text-4xl md:text-5xl font-bold text-slate-50 mb-4">
+            My Projects
+          </h2>
+          <p class="text-slate-400 max-w-2xl mx-auto">
+            A curated selection of projects highlighting my frontend skills,
+            clean UI design, and responsive development.
+          </p>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+
+          <!-- Project Card -->
+          <article class="bg-gray-900 border border-gray-800 rounded-xl p-5 transition hover:border-blue-500">
+
+            <img src="Assets/Images/showroom-car-image.jpg" alt="Showroom Car Website preview" loading="lazy"
+              class="w-full aspect-video object-cover rounded-lg mb-5" />
+
+            <h3 class="text-lg font-semibold text-slate-50 mb-2">
+              Showroom Car Website
+            </h3>
+
+            <p class="text-slate-400 text-sm mb-4">
+              A modern Toyota-inspired car showroom website featuring responsive
+              layouts and smooth user experience.
+            </p>
+
+            <!-- Tech Stack -->
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">HTML</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">CSS</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">Grid</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">UI/UX</span>
+            </div>
+
+            <a href="https://github.com/MuhammadEsharib/Showroom-Site"
+              class="text-sm text-blue-400 hover:text-blue-300 transition">
+              View Project →
+            </a>
+          </article>
+
+          <!-- Project Card -->
+          <article class="bg-gray-900 border border-gray-800 rounded-xl p-5 transition hover:border-blue-500">
+
+            <img src="Assets/Images/login-form.jpg" alt="Responsive Contact Form preview" loading="lazy"
+              class="w-full aspect-video object-cover rounded-lg mb-5" />
+
+            <h3 class="text-lg font-semibold text-slate-50 mb-2">
+              Responsive Contact Form
+            </h3>
+
+            <p class="text-slate-400 text-sm mb-4">
+              A clean, mobile-first contact form with validation and smooth
+              interaction for users.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">HTML</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">CSS</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">Forms</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">Mobile-first</span>
+            </div>
+
+            <a href="https://github.com/MuhammadEsharib/Portfolio-Website"
+              class="text-sm text-blue-400 hover:text-blue-300 transition">
+              View Project →
+            </a>
+          </article>
+
+          <!-- Project Card -->
+          <article class="bg-gray-900 border border-gray-800 rounded-xl p-5 transition hover:border-blue-500">
+
+            <img src="Assets/Images/website-page.jpg" alt="Usability Hub Clone preview" loading="lazy"
+              class="w-full aspect-video object-cover rounded-lg mb-5" />
+
+            <h3 class="text-lg font-semibold text-slate-50 mb-2">
+              Usability Hub Clone
+            </h3>
+
+            <p class="text-slate-400 text-sm mb-4">
+              A responsive clone of the Usability Hub website with simple layouts
+              and improved usability across devices.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">HTML</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">CSS</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">Responsive</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">UI/UX</span>
+            </div>
+
+            <a href="https://github.com/MuhammadEsharib/Usability-Website-Clone"
+              class="text-sm text-blue-400 hover:text-blue-300 transition">
+              View Project →
+            </a>
+          </article>
+
+          <!-- Project Card -->
+          <article class="bg-gray-900 border border-gray-800 rounded-xl p-5 transition hover:border-blue-500">
+
+            <img src="https://plus.unsplash.com/premium_photo-1720744786849-a7412d24ffbf" alt="Blog project preview"
+              loading="lazy" class="w-full aspect-video object-cover rounded-lg mb-5" />
+
+            <h3 class="text-lg font-semibold text-slate-50 mb-2">
+              My Blog
+            </h3>
+
+            <p class="text-slate-400 text-sm mb-4">
+              A beginner-friendly educational blog built with HTML, CSS, and
+              JavaScript to explain core web concepts.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-5">
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">HTML</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">CSS</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">Responsive</span>
+              <span class="bg-gray-800 text-slate-300 text-xs px-3 py-1 rounded-full">Education</span>
+            </div>
+
+            <a href="blog.html" class="text-sm text-blue-400 hover:text-blue-300 transition">
+              View Project →
+            </a>
+          </article>
+
+        </div>
+
+        <!-- View More -->
+        <div class="text-center mt-14">
+          <a href="projects.html"
+            class="inline-block bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-lg transition">
+            View More Projects
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 px-4 bg-slate-950 text-center">
+      <div class="max-w-5xl mx-auto">
+
+        <h2 class="text-4xl md:text-5xl font-bold text-slate-50 mb-12">
+          What People Say
+        </h2>
+
+        <div class="grid gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Testimonial 1 -->
+          <div class="bg-gray-900 border border-gray-800 rounded-xl p-6 shadow hover:shadow-lg transition">
+            <p class="italic text-slate-300 mb-4">
+              "Dev created our website faster than expected, and the design looks amazing!"
+            </p>
+            <h4 class="text-slate-50 font-semibold">John Doe, CEO of TechCorp</h4>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="bg-gray-900 border border-gray-800 rounded-xl p-6 shadow hover:shadow-lg transition">
+            <p class="italic text-slate-300 mb-4">
+              "Highly professional and great communication. My web app works flawlessly."
+            </p>
+            <h4 class="text-slate-50 font-semibold">Jane Smith, Startup Founder</h4>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="bg-gray-900 border border-gray-800 rounded-xl p-6 shadow hover:shadow-lg transition">
+            <p class="italic text-slate-300 mb-4">
+              "MegaPortfolio exceeded our expectations. The UI is smooth and responsive."
+            </p>
+            <h4 class="text-slate-50 font-semibold">Alex Johnson, Designer</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Services Section -->
+    <section id="service" class="py-24 px-4 bg-gray-900 text-center">
+      <div class="max-w-6xl mx-auto">
+
+        <h2 class="text-4xl md:text-5xl font-bold text-slate-50 mb-12">
+          My Services
+        </h2>
+
+        <div class="grid gap-8 sm:grid-cols-1 md:grid-cols-3">
+
+          <!-- Service 1 -->
+          <div class="bg-gray-800 border border-gray-700 rounded-xl p-6 shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-blue-400 mb-2">Web Development</h3>
+            <p class="text-slate-300">
+              Building responsive, fast, and modern websites using HTML, CSS, JavaScript, and popular frameworks.
+            </p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="bg-gray-800 border border-gray-700 rounded-xl p-6 shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-blue-400 mb-2">UI/UX Design</h3>
+            <p class="text-slate-300">
+              Designing intuitive, visually appealing interfaces focused on user experience and accessibility.
+            </p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="bg-gray-800 border border-gray-700 rounded-xl p-6 shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-blue-400 mb-2">Consulting</h3>
+            <p class="text-slate-300">
+              Helping businesses improve their digital presence with modern web solutions and best practices.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Slider Section -->
+    <section id="featured-work" class="py-24 px-4 bg-slate-950 text-white">
+      <div class="max-w-6xl mx-auto">
+        <!-- Heading -->
+        <h2 class="text-4xl md:text-5xl font-extrabold text-center mb-12">
+          Our Creative Portfolio
+        </h2>
+
+        <!-- Slider Container -->
+        <div class="slider-container flex gap-6 overflow-x-auto snap-x snap-mandatory px-2">
+
+          <!-- Slide 1 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/1181676/pexels-photo-1181676.jpeg" alt="Clean Code"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Clean & Efficient Code</h3>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg" alt="Modern Web Design"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Modern Web Design</h3>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg" alt="UI/UX Design"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">UI/UX Design Concepts</h3>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg" alt="Mobile App"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Mobile App Development</h3>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg" alt="Team Collaboration"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Team Collaboration</h3>
+            </div>
+          </div>
+
+          <!-- Slide 6 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg" alt="Backend Development"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Backend Systems Engineering</h3>
+            </div>
+          </div>
+
+          <!-- Slide 7 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg" alt="Analytics & Insights"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Analytics & Insights</h3>
+            </div>
+          </div>
+
+          <!-- Slide 8 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg" alt="Branding & Identity"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Branding & Visual Identity</h3>
+            </div>
+          </div>
+
+          <!-- Slide 9 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/3182751/pexels-photo-3182751.jpeg" alt="Creative Strategy"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Creative Strategy</h3>
+            </div>
+          </div>
+
+          <!-- Slide 10 -->
+          <div
+            class="flex-shrink-0 w-64 md:w-80 lg:w-96 h-64 relative rounded-xl shadow-lg snap-start hover:scale-105 transition-transform duration-300">
+            <img src="https://images.pexels.com/photos/3182810/pexels-photo-3182810.jpeg" alt="Innovative Solutions"
+              class="w-full h-full object-cover rounded-xl" />
+            <div class="absolute inset-0 bg-black/50 flex items-center justify-center rounded-xl p-4">
+              <h3 class="text-white text-xl font-semibold text-center">Innovative Solutions</h3>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-4 bg-gray-900 text-white">
+      <div class="max-w-2xl mx-auto text-center">
+
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">
+          Contact Me
+        </h1>
+        <p class="text-slate-300 mb-8">
+          Have a project in mind or want to collaborate? Fill out the form below and I will respond within 24-48 hours.
+        </p>
+
+        <form class="bg-gray-800 p-6 rounded-xl shadow-md space-y-6">
+          <div>
+            <label for="name" class="block text-left mb-2 font-semibold">Name</label>
+            <input type="text" id="name" autocomplete="name" placeholder="Your Name"
+              class="w-full p-3 rounded-lg border border-gray-700 bg-gray-900 text-white focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="email" class="block text-left mb-2 font-semibold">Email</label>
+            <input type="email" id="email" autocomplete="email" placeholder="you@example.com"
+              class="w-full p-3 rounded-lg border border-gray-700 bg-gray-900 text-white focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          </div>
+
+          <div>
+            <label for="message" class="block text-left mb-2 font-semibold">Message</label>
+            <textarea rows="6" id="message" placeholder="Write your message here"
+              class="w-full p-3 rounded-lg border border-gray-700 bg-gray-900 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+          </div>
+
+          <button type="submit"
+            class="w-full bg-blue-500 hover:bg-blue-600 text-white font-semibold py-3 rounded-lg transition">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-8 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+
+      <!-- Copyright -->
+      <p class="text-sm md:text-base text-gray-400">
+        &copy; 2025 MegaPortfolio. All rights reserved.
+      </p>
+
+      <!-- Social Icons -->
+      <div class="flex gap-4">
+        <a href="#" class="transition-transform hover:scale-110">
+          <img src="Assets/Images/instagram.png" alt="Instagram" fetchpriority="low" loading="lazy"
+            class="w-8 h-8 object-contain" />
+        </a>
+        <a href="#" class="transition-transform hover:scale-110">
+          <img src="Assets/Images/facebook.png" alt="Facebook" loading="lazy" fetchpriority="low"
+            class="w-8 h-8 object-contain" />
+        </a>
+        <a href="#" class="transition-transform hover:scale-110">
+          <img src="Assets/Images/twitter.png" alt="Twitter" loading="lazy" fetchpriority="low"
+            class="w-8 h-8 object-contain" />
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="JavaScript/menu.js"></script>
+  <script src="JavaScript/scroll.js"></script>
+  <script src="JavaScript/slides.js"></script>
+</body>
+
+</html>

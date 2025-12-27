@@ -1,0 +1,21 @@
+/* Relaxed horizontal scroll */
+.slider-container {
+  -webkit-overflow-scrolling: touch;
+  /* buttery inertia on mobile */
+  scroll-behavior: smooth;
+}
+
+/* Optional scrollbar style */
+.slider-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider-container::-webkit-scrollbar-thumb {
+  background: rgba(100, 149, 237, 0.6);
+  /* CornflowerBlue */
+  border-radius: 4px;
+}
+
+.slider-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}

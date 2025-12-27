@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="stylesheet" href="../Favicon/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Prism.js -->
+    <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-markup.min.js"></script>
+</head>
+
+<body class="p-4 flex flex-col justify-center items-center bg-gray-900 text-white min-h-screen">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-slate-900 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="../index.html" class="text-xl font-bold text-blue-400 tracking-tight">
+                MegaPortfolio
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+                <a href="../index.html" class="hover:text-blue-400 transition">Home</a>
+                <a href="../about.html" class="hover:text-blue-400 transition">About</a>
+                <a href="../projects.html" class="hover:text-blue-400 transition">Projects</a>
+                <a href="../service.html" class="hover:text-blue-400 transition">Services</a>
+                <a href="../contact.html" class="hover:text-blue-400 transition">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" aria-label="Open menu" class="md:hidden focus:outline-none">
+                <img id="menu-icon" src="../Assets/Icons/bars-solid-full.svg" alt="Menu" loading="lazy"
+                    class="w-6 h-6 opacity-80 hover:opacity-100 transition" />
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav id="mobile-menu" class="fixed top-0 left-0 h-full w-56 bg-slate-900 border-r border-gray-800
+             md:hidden z-50 transform -translate-x-full opacity-0 pointer-events-none
+             transition-all duration-300 ease-out p-6 space-y-6">
+
+            <a href="../index.html" class="block text-slate-300 hover:text-blue-400 transition">Home</a>
+            <a href="../about.html" class="block text-slate-300 hover:text-blue-400 transition">About</a>
+            <a href="../projects.html" class="block text-slate-300 hover:text-blue-400 transition">Projects</a>
+            <a href="../service.html" class="block text-slate-300 hover:text-blue-400 transition">Services</a>
+            <a href="../contact.html" class="block text-slate-300 hover:text-blue-400 transition">Contact</a>
+
+        </nav>
+    </header>
+
+    <main>
+        <section class="main-container flex flex-col justify-center items-center">
+            <h1 class="text-4xl font-extrabold text-blue-400 mb-6 text-center animate-pulse">Unlock the Magic Behind the
+                Project ✨</h1>
+            <p class="mb-6 text-gray-300 text-center">Peek under the hood and see the secrets of this project. Ready to
+                be amazed? 🚀</p>
+            <div class="modal-container">
+                <button id="openModal"
+                    class="bg-blue-500 font-bold px-6 py-3 rounded-xl hover:bg-blue-600 transition transform hover:scale-105">Open
+                    the Vault 🔐</button>
+            </div>
+            <div id="modal" class="fixed inset-0 z-50 hidden justify-center items-center" role="dialog"
+                aria-labelledby="modal-title">
+                <div id="overlay" class="absolute inset-0 bg-black/70 "></div>
+                <div id="modalCard"
+                    class="relative bg-gray-900 w-full flex flex-col p-6 max-w-4xl shadow-xl rounded-xl transform scale-90 opacity-0 transition-all duration-500 ease-in-out">
+                    <button id="closeModal"
+                        class="absolute right-4 top-4 text-2xl hover:text-red-500 transition">X</button>
+                    <h2 id="modal-title" class="text-center text-blue-400 mb-4 font-bold text-2xl"> Source Code: Handle
+                        With Care ⚡
+                    </h2>
+                    <p class="text-gray-300 mb-4 text-center">Only the brave shall copy this code 🛡️</p>
+                    <pre class="max-h-[60vh] overflow-auto rounded-lg p-4 bg-gray-800">
+                        <code id="codeBlock" class="language-html">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+
+&lt;head&gt;
+&lt;meta charset="UTF-8" /&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+&lt;title&gt;YouTube Clone&lt;/title&gt;
+&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+&lt;/head&gt;
+
+&lt;body class="bg-[#0f0f0f] text-white"&gt;
+
+&lt;!-- ================= NAVBAR ================= --&gt;
+&lt;header class="fixed top-0 left-0 right-0 bg-[#0f0f0f] border-b border-neutral-800 z-50"&gt;
+&lt;div class="flex items-center justify-between px-4 h-14"&gt;
+
+&lt;div class="flex items-center gap-4"&gt;
+&lt;button class="md:hidden text-xl"&gt;☰&lt;/button&gt;
+&lt;span class="font-bold text-lg"&gt;YouClone&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;div class="hidden sm:flex flex-1 max-w-xl mx-4"&gt;
+&lt;input class="flex-1 px-4 py-2 bg-black border border-neutral-700 rounded-l-full outline-none"
+placeholder="Search"&gt;
+&lt;button class="px-5 bg-neutral-800 border border-neutral-700 rounded-r-full"&gt;🔍&lt;/button&gt;
+&lt;/div&gt;
+
+&lt;div class="flex items-center gap-4"&gt;
+&lt;span class="hidden sm:block"&gt;🎤&lt;/span&gt;
+&lt;div class="w-8 h-8 rounded-full bg-gradient-to-br from-purple-500 to-pink-500"&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;/header&gt;
+
+&lt;!-- ================= MAIN ================= --&gt;
+&lt;div class="flex pt-14"&gt;
+
+&lt;!-- SIDEBAR --&gt;
+&lt;aside class="hidden md:block w-56 border-r border-neutral-800 px-2 py-4"&gt;
+&lt;a class="flex gap-4 px-3 py-2 rounded-lg hover:bg-neutral-800"&gt;🏠 Home&lt;/a&gt;
+&lt;a class="flex gap-4 px-3 py-2 rounded-lg hover:bg-neutral-800"&gt;⚡ Shorts&lt;/a&gt;
+&lt;a class="flex gap-4 px-3 py-2 rounded-lg hover:bg-neutral-800"&gt;📺 Subscriptions&lt;/a&gt;
+&lt;hr class="my-3 border-neutral-800"&gt;
+&lt;a class="flex gap-4 px-3 py-2 rounded-lg hover:bg-neutral-800"&gt;🕒 History&lt;/a&gt;
+&lt;/aside&gt;
+
+&lt;!-- CONTENT --&gt;
+&lt;main class="flex-1 px-4 py-6"&gt;
+
+&lt;!-- CATEGORIES --&gt;
+&lt;div class="flex gap-3 overflow-x-auto pb-4"&gt;
+&lt;span class="bg-white text-black px-4 py-1 rounded-full text-sm"&gt;All&lt;/span&gt;
+&lt;span class="bg-neutral-800 px-4 py-1 rounded-full text-sm"&gt;Coding&lt;/span&gt;
+&lt;span class="bg-neutral-800 px-4 py-1 rounded-full text-sm"&gt;Design&lt;/span&gt;
+&lt;span class="bg-neutral-800 px-4 py-1 rounded-full text-sm"&gt;Tech&lt;/span&gt;
+&lt;span class="bg-neutral-800 px-4 py-1 rounded-full text-sm"&gt;Gaming&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;!-- VIDEO GRID --&gt;
+&lt;section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"&gt;
+
+&lt;!-- VIDEO CARD --&gt;
+&lt;article&gt;
+&lt;svg viewBox="0 0 400 225" class="rounded-xl mb-3 w-full"&gt;
+&lt;defs&gt;
+&lt;linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"&gt;
+&lt;stop offset="0%" stop-color="#6366f1" /&gt;
+&lt;stop offset="100%" stop-color="#22d3ee" /&gt;
+&lt;/linearGradient&gt;
+&lt;/defs&gt;
+&lt;rect width="400" height="225" fill="url(#g1)" /&gt;
+&lt;text x="200" y="120" text-anchor="middle" fill="white" font-size="28" font-weight="bold"&gt;Tailwind UI&lt;/text&gt;
+&lt;/svg&gt;
+
+&lt;div class="flex gap-3"&gt;
+&lt;div class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-500 to-cyan-400"&gt;&lt;/div&gt;
+&lt;div&gt;
+&lt;h3 class="font-semibold text-sm"&gt;Build a Real YouTube Clone&lt;/h3&gt;
+&lt;p class="text-xs text-neutral-400"&gt;Esharib Dev&lt;/p&gt;
+&lt;p class="text-xs text-neutral-400"&gt;120K views • 2 days ago&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+
+&lt;!-- VIDEO CARD --&gt;
+&lt;article&gt;
+&lt;svg viewBox="0 0 400 225" class="rounded-xl mb-3 w-full"&gt;
+&lt;defs&gt;
+&lt;linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"&gt;
+&lt;stop offset="0%" stop-color="#ec4899" /&gt;
+&lt;stop offset="100%" stop-color="#f97316" /&gt;
+&lt;/linearGradient&gt;
+&lt;/defs&gt;
+&lt;rect width="400" height="225" fill="url(#g2)" /&gt;
+&lt;text x="200" y="120" text-anchor="middle" fill="white" font-size="26" font-weight="bold"&gt;JavaScript&lt;/text&gt;
+&lt;/svg&gt;
+
+&lt;div class="flex gap-3"&gt;
+&lt;div class="w-9 h-9 rounded-full bg-gradient-to-br from-pink-500 to-orange-400"&gt;&lt;/div&gt;
+&lt;div&gt;
+&lt;h3 class="font-semibold text-sm"&gt;JavaScript Projects&lt;/h3&gt;
+&lt;p class="text-xs text-neutral-400"&gt;Code Labs&lt;/p&gt;
+&lt;p class="text-xs text-neutral-400"&gt;98K views • 1 week ago&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+
+&lt;!-- VIDEO CARD --&gt;
+&lt;article&gt;
+&lt;svg viewBox="0 0 400 225" class="rounded-xl mb-3 w-full"&gt;
+&lt;defs&gt;
+&lt;linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"&gt;
+&lt;stop offset="0%" stop-color="#22c55e" /&gt;
+&lt;stop offset="100%" stop-color="#14b8a6" /&gt;
+&lt;/linearGradient&gt;
+&lt;/defs&gt;
+&lt;rect width="400" height="225" fill="url(#g3)" /&gt;
+&lt;text x="200" y="120" text-anchor="middle" fill="white" font-size="26" font-weight="bold"&gt;Web Dev&lt;/text&gt;
+&lt;/svg&gt;
+
+&lt;div class="flex gap-3"&gt;
+&lt;div class="w-9 h-9 rounded-full bg-gradient-to-br from-green-500 to-teal-400"&gt;&lt;/div&gt;
+&lt;div&gt;
+&lt;h3 class="font-semibold text-sm"&gt;Modern Web Development&lt;/h3&gt;
+&lt;p class="text-xs text-neutral-400"&gt;Frontend Hub&lt;/p&gt;
+&lt;p class="text-xs text-neutral-400"&gt;210K views • 3 days ago&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/article&gt;
+
+&lt;/section&gt;
+&lt;/main&gt;
+&lt;/div&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;
+
+                        </code>
+                    </pre>
+                    <!-- Copy Button -->
+                    <div class="mt-4 flex justify-center">
+                        <button id="copyCode"
+                            class="bg-green-500 py-2 font-medium px-6 rounded-lg hover:bg-green-600 transition transform hover:scale-105">Grab
+                            the Magic ✨</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../JavaScript/menu.js"></script>
+    <script src="../JavaScript/code.js"></script>
+    <script src="../JavaScript/scroll.js"></script>
+</body>
+
+</html>

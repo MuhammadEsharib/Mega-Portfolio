@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="stylesheet" href="../Favicon/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Prism.js -->
+    <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-markup.min.js"></script>
+</head>
+
+<body class="p-4 flex flex-col justify-center items-center bg-gray-900 text-white min-h-screen">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-slate-900 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="../index.html" class="text-xl font-bold text-blue-400 tracking-tight">
+                MegaPortfolio
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+                <a href="../index.html" class="hover:text-blue-400 transition">Home</a>
+                <a href="../about.html" class="hover:text-blue-400 transition">About</a>
+                <a href="../projects.html" class="hover:text-blue-400 transition">Projects</a>
+                <a href="../service.html" class="hover:text-blue-400 transition">Services</a>
+                <a href="../contact.html" class="hover:text-blue-400 transition">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" aria-label="Open menu" class="md:hidden focus:outline-none">
+                <img id="menu-icon" src="../Assets/Icons/bars-solid-full.svg" alt="Menu" loading="lazy"
+                    class="w-6 h-6 opacity-80 hover:opacity-100 transition" />
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav id="mobile-menu" class="fixed top-0 left-0 h-full w-56 bg-slate-900 border-r border-gray-800
+             md:hidden z-50 transform -translate-x-full opacity-0 pointer-events-none
+             transition-all duration-300 ease-out p-6 space-y-6">
+
+            <a href="../index.html" class="block text-slate-300 hover:text-blue-400 transition">Home</a>
+            <a href="../about.html" class="block text-slate-300 hover:text-blue-400 transition">About</a>
+            <a href="../projects.html" class="block text-slate-300 hover:text-blue-400 transition">Projects</a>
+            <a href="../service.html" class="block text-slate-300 hover:text-blue-400 transition">Services</a>
+            <a href="../contact.html" class="block text-slate-300 hover:text-blue-400 transition">Contact</a>
+
+        </nav>
+    </header>
+
+    <main>
+        <section class="main-container flex flex-col justify-center items-center">
+            <h1 class="text-4xl font-extrabold text-blue-400 mb-6 text-center animate-pulse">Unlock the Magic Behind the
+                Project ✨</h1>
+            <p class="mb-6 text-gray-300 text-center">Peek under the hood and see the secrets of this project. Ready to
+                be amazed? 🚀</p>
+            <div class="modal-container">
+                <button id="openModal"
+                    class="bg-blue-500 font-bold px-6 py-3 rounded-xl hover:bg-blue-600 transition transform hover:scale-105">Open
+                    the Vault 🔐</button>
+            </div>
+            <div id="modal" class="fixed inset-0 z-50 hidden justify-center items-center" role="dialog"
+                aria-labelledby="modal-title">
+                <div id="overlay" class="absolute inset-0 bg-black/70 "></div>
+                <div id="modalCard"
+                    class="relative bg-gray-900 w-full flex flex-col p-6 max-w-4xl shadow-xl rounded-xl transform scale-90 opacity-0 transition-all duration-500 ease-in-out">
+                    <button id="closeModal"
+                        class="absolute right-4 top-4 text-2xl hover:text-red-500 transition">X</button>
+                    <h2 id="modal-title" class="text-center text-blue-400 mb-4 font-bold text-2xl"> Source Code: Handle
+                        With Care ⚡
+                    </h2>
+                    <p class="text-gray-300 mb-4 text-center">Only the brave shall copy this code 🛡️</p>
+                    <pre class="max-h-[60vh] overflow-auto rounded-lg p-4 bg-gray-800">
+                        <code id="codeBlock" class="language-html">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;title&gt;Faulty Calculator | JavaScript&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+&lt;!-- Write Body Content here --&gt;
+
+&lt;script&gt;
+// Task: Faulty calculator for fun.
+// Take two inputs from user
+let num1 = Number(prompt("Enter 1st number: "));
+let num2 = Number(prompt("Enter 2nd number: "));
+// Ask user to choose operation
+let operation = prompt("Choose operation (+,-,*,/) : ");
+let result; // Declare result
+let canproceed = true; // Declare and initialize the continue or break for conditions
+
+// Input validation
+if (isNaN(num1) || isNaN(num2)) {
+alert("Invalid input! Please enter numbers only.");
+canproceed = false;
+}
+
+// Basic functions
+if (operation === "+") {
+result = num1 + num2;
+}
+else if (operation === "-") {
+result = num1 - num2;
+}
+else if (operation === "*") {
+result = num1 * num2;
+}
+else if (operation === "/") {
+if (num2 === 0) {
+alert("Can't divide by 0!");
+canproceed = false;
+} else {
+result = num1 / num2;
+}
+}
+else {
+alert("Invalid operation! ");
+canproceed = false;
+}
+
+// To make it faulty with help of randomness.
+if (canproceed) {
+let randomnumber = Math.random();
+let r = Math.random();
+let operators = operation;
+
+if (randomnumber &lt; 0.8) {
+result = result + (Math.random() * 8 - 4);
+
+if (r &lt; 0.2) {
+operators = "+";
+}
+else if (r &lt; 0.5) {
+operators = "-";
+}
+else if (r &lt; 0.7) {
+operators = "*";
+}
+else {
+operators = "/";
+}
+}
+
+// Display result to console and on alert.
+alert("Result: " + num1 + " " + operators + " " + num2 + " = " + result.toFixed(3));
+console.log("Random number: " + randomnumber);
+}
+&lt;/script&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;
+
+                        </code>
+                    </pre>
+                    <!-- Copy Button -->
+                    <div class="mt-4 flex justify-center">
+                        <button id="copyCode"
+                            class="bg-green-500 py-2 font-medium px-6 rounded-lg hover:bg-green-600 transition transform hover:scale-105">Grab
+                            the Magic ✨</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../JavaScript/menu.js"></script>
+    <script src="../JavaScript/code.js"></script>
+    <script src="../JavaScript/scroll.js"></script>
+</body>
+
+</html>

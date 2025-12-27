@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="shortcut icon" href="Favicon/favicon.ico" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 bg-slate-900 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="index.html" class="text-xl font-bold text-blue-400 tracking-tight">
+                MegaPortfolio
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+                <a href="index.html" class="hover:text-blue-400 transition">Home</a>
+                <a href="about.html" class="hover:text-blue-400 transition">About</a>
+                <a href="projects.html" class="hover:text-blue-400 transition">Projects</a>
+                <a href="service.html" class="hover:text-blue-400 transition">Services</a>
+                <a href="contact.html" class="hover:text-blue-400 transition">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-toggle" aria-label="Open menu" class="md:hidden focus:outline-none">
+                <img id="menu-icon" src="Assets/Icons/bars-solid-full.svg" alt="Menu" loading="lazy"
+                    class="w-6 h-6 opacity-80 hover:opacity-100 transition" />
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav id="mobile-menu" class="fixed top-0 left-0 h-full w-56 bg-slate-900 border-r border-gray-800
+             md:hidden z-50 transform -translate-x-full opacity-0 pointer-events-none
+             transition-all duration-300 ease-out p-6 space-y-6">
+
+            <a href="index.html" class="block text-slate-300 hover:text-blue-400 transition">Home</a>
+            <a href="about.html" class="block text-slate-300 hover:text-blue-400 transition">About</a>
+            <a href="projects.html" class="block text-slate-300 hover:text-blue-400 transition">Projects</a>
+            <a href="service.html" class="block text-slate-300 hover:text-blue-400 transition">Services</a>
+            <a href="contact.html" class="block text-slate-300 hover:text-blue-400 transition">Contact</a>
+
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="py-24 px-4 bg-slate-950">
+            <div class="max-w-5xl mx-auto text-center">
+
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-50 mb-6">
+                    About Me
+                </h2>
+
+                <p class="text-slate-400 max-w-3xl mx-auto mb-14 leading-relaxed">
+                    I'm a student and aspiring frontend developer passionate about creating clean, responsive,
+                    and user-friendly web experiences. I enjoy learning new technologies, building projects,
+                    and turning ideas into interactive interfaces.
+                </p>
+
+                <!-- Stats -->
+                <div class="grid gap-5 grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
+                    <div class="border border-gray-800 rounded-xl py-6">
+                        <h3 class="text-3xl font-bold text-blue-400 mb-2">6+</h3>
+                        <p class="text-slate-400 text-sm">Months Learning</p>
+                    </div>
+
+                    <div class="border border-gray-800 rounded-xl py-6">
+                        <h3 class="text-3xl font-bold text-blue-400 mb-2">15+</h3>
+                        <p class="text-slate-400 text-sm">Projects Completed</p>
+                    </div>
+
+                    <div class="border border-gray-800 rounded-xl py-6">
+                        <h3 class="text-3xl font-bold text-blue-400 mb-2">4+</h3>
+                        <p class="text-slate-400 text-sm">Technologies Learned</p>
+                    </div>
+
+                    <div class="border border-gray-800 rounded-xl py-6">
+                        <h3 class="text-3xl font-bold text-blue-400 mb-2">5+</h3>
+                        <p class="text-slate-400 text-sm">Courses Completed</p>
+                    </div>
+
+                    <div class="border border-gray-800 rounded-xl py-6">
+                        <h3 class="text-3xl font-bold text-blue-400 mb-2">5+</h3>
+                        <p class="text-slate-400 text-sm">Web Built</p>
+                    </div>
+
+                    <div class="border border-gray-800 rounded-xl py-6">
+                        <h3 class="text-3xl font-bold text-blue-400 mb-2">2+</h3>
+                        <p class="text-slate-400 text-sm">GitHub Contributions</p>
+                    </div>
+                </div>
+
+                <!-- Optional Bio Paragraph -->
+                <p class="text-slate-400 max-w-3xl mx-auto mt-14 leading-relaxed">
+                    I’m eager to continue growing as a developer, explore new tools, and collaborate on fun projects.
+                    My goal is to build a strong portfolio and gain real-world experience while learning and
+                    experimenting
+                    with modern web technologies.
+                </p>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <!-- Copyright -->
+            <p class="text-sm md:text-base text-gray-400">
+                &copy; 2025 MegaPortfolio. All rights reserved.
+            </p>
+
+            <!-- Social Icons -->
+            <div class="flex gap-4">
+                <a href="#" class="transition-transform hover:scale-110">
+                    <img src="Assets/Images/instagram.png" alt="Instagram" loading="lazy"
+                        class="w-8 h-8 object-contain" />
+                </a>
+                <a href="#" class="transition-transform hover:scale-110">
+                    <img src="Assets/Images/facebook.png" alt="Facebook" loading="lazy"
+                        class="w-8 h-8 object-contain" />
+                </a>
+                <a href="#" class="transition-transform hover:scale-110">
+                    <img src="Assets/Images/twitter.png" alt="Twitter" loading="lazy" class="w-8 h-8 object-contain" />
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="JavaScript/menu.js"></script>
+    <script src="JavaScript/scroll.js"></script>
+</body>
+
+</html>
